@@ -1,0 +1,16 @@
+# Büyük veri setleri (GitHub'a gitmesin)
+*.json
+*.csv
+*.csv.gz
+*.parquet
+*.zip
+*.npz
+
+# Python / Jupyter geçici dosyaları
+__pycache__/
+.ipynb_checkpoints/
+
+IMDB_reviews.json
+imdb_100k.csv.gz
+*.csv.gz
+desktop.ini
